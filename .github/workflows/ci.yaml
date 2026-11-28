@@ -1,0 +1,11 @@
+name: CI
+
+on: 
+  push:
+    branches: [master]
+
+jobs:
+  postcard:
+    runs-on: ubuntu-latest
+    steps:
+      - run : node --version
